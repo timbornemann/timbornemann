@@ -8,11 +8,14 @@ Learning by building is where real progress happens
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
-<p align="center">
-  <img src="https://github.com/timbornemann/timbornemann/blob/main/github-metrics.svg" alt="Metrics" width="100%">
-</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="./github-metrics-mobile.svg">
+  <img src="./github-metrics.svg" alt="Tim's GitHub activity: contribution calendar, public and private authored commits, streaks, and repository statistics." width="100%">
+</picture>
+
+[Full-size graphic](./github-metrics.svg) · [How these statistics are counted](docs/profile-metrics.md)
 
 ---
 
