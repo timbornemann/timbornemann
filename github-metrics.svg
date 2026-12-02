@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="888" viewBox="0 0 1000 888" role="img" aria-labelledby="title description">
 <title id="title">Tim Bornemann | GitHub Activities</title>
-<desc id="description">Joined GitHub 6 years ago. Followed by 5 users. 1653 contributions from 2026-06-03 to 2026-12-01. Authored commits include public and private repositories. Current commit streak: 3 days; longest: 23 days. In the last 182 days: peak 79 commits, daily average 9.02. Authored commits: 6,421. Pull requests opened: 753. Pull requests reviewed: 4. Issues opened: 16. Issue comments: 3. Repositories: 58. Stargazers: 90. Forks: 3. Watchers: 13. Space used: 751.5 MiB. Public packages: 10.</desc>
+<desc id="description">Joined GitHub 6 years ago. Followed by 5 users. 1626 contributions from 2026-06-04 to 2026-12-02. Authored commits include public and private repositories. Current commit streak: 4 days; longest: 23 days. In the last 182 days: peak 79 commits, daily average 8.84. Authored commits: 6,433. Pull requests opened: 753. Pull requests reviewed: 4. Issues opened: 16. Issue comments: 4. Repositories: 58. Stargazers: 90. Forks: 4. Watchers: 13. Space used: 752.8 MiB. Public packages: 10.</desc>
 <defs>
   <linearGradient id="paper" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#1b1b1b"/><stop offset=".58" stop-color="#101010"/><stop offset="1" stop-color="#171717"/></linearGradient>
   <linearGradient id="field" x2="1" y2=".65" gradientUnits="objectBoundingBox"><stop stop-color="#272727"/><stop offset=".66" stop-color="#1b1b1b"/><stop offset="1" stop-color="#242424"/></linearGradient>
@@ -9,15 +9,14 @@
 <rect x="0.5" y="0.5" width="999" height="887" rx="18" fill="url(#paper)" stroke="#414141"/>
 <g transform="translate(34 26)"><path d="m0 7 11-6 11 6-11 6z" fill="#f3f3f3"/><path d="m0 10 11 6 11-6v3l-11 6-11-6z" fill="#bdbdbd"/></g>
 <text class="mono" x="66" y="41" font-size="13" font-weight="400" fill="#f3f3f3" text-anchor="start" letter-spacing="1.1">TIM BORNEMANN / GITHUB</text>
-<text class="mono" x="966" y="41" font-size="12" font-weight="400" fill="#bdbdbd" text-anchor="end" letter-spacing="1.1">AS OF 2026-12-01</text>
+<text class="mono" x="966" y="41" font-size="12" font-weight="400" fill="#bdbdbd" text-anchor="end" letter-spacing="1.1">AS OF 2026-12-02</text>
 <text class="display" x="34" y="94" font-size="56" font-weight="400" fill="#f3f3f3" text-anchor="start" letter-spacing="-1.6">GitHub Activities</text>
 <text class="sans" x="35" y="122" font-size="17" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Joined GitHub 6 years ago   /   Followed by 5 users</text>
 <rect x="34" y="148" width="932" height="308" rx="15" fill="url(#field)" stroke="#414141"/>
 <text class="sans" x="58" y="182" font-size="25" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">Contribution calendar</text>
-<text class="sans" x="58" y="205" font-size="15" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Jun 3 to Dec 1, 2026</text>
-<text class="sans" x="942" y="183" font-size="34" font-weight="600" fill="#f3f3f3" text-anchor="end" letter-spacing="0">1,653</text>
+<text class="sans" x="58" y="205" font-size="15" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Jun 4 to Dec 2, 2026</text>
+<text class="sans" x="942" y="183" font-size="34" font-weight="600" fill="#f3f3f3" text-anchor="end" letter-spacing="0">1,626</text>
 <text class="sans" x="942" y="204" font-size="15" font-weight="400" fill="#bdbdbd" text-anchor="end" letter-spacing="0">contributions</text>
-<g><title>2026-06-03: 39 contributions</title><path fill="#729750" d="M111.2 307.9L137.9 306L137.9 347.6L111.2 349.5Z"/><path fill="#94bd6a" d="M137.9 306L149.7 297.1L149.7 338.7L137.9 347.6Z"/><path fill="#c5f58e" d="M123 299L149.7 297.1L137.9 306L111.2 307.9Z"/></g>
 <g><title>2026-06-04: 8 contributions</title><path fill="#254a44" d="M98.2 333.3L124.9 331.4L124.9 357.4L98.2 359.3Z"/><path fill="#325e53" d="M124.9 331.4L136.7 322.5L136.7 348.5L124.9 357.4Z"/><path fill="#437768" d="M110 324.4L136.7 322.5L124.9 331.4L98.2 333.3Z"/></g>
 <g><title>2026-06-05: 18 contributions</title><path fill="#306249" d="M85.2 335.3L111.9 333.4L111.9 367.2L85.2 369.1Z"/><path fill="#41815e" d="M111.9 333.4L123.7 324.5L123.7 358.3L111.9 367.2Z"/><path fill="#59a87c" d="M97 326.4L123.7 324.5L111.9 333.4L85.2 335.3Z"/></g>
 <g><title>2026-06-06: 0 contributions</title><path fill="#292929" d="M72.2 377.3L98.9 375.4L98.9 377L72.2 378.9Z"/><path fill="#323232" d="M98.9 375.4L110.7 366.5L110.7 368.1L98.9 377Z"/><path fill="#414141" d="M84 368.4L110.7 366.5L98.9 375.4L72.2 377.3Z"/></g>
@@ -198,7 +197,8 @@
 <g><title>2026-11-28: 0 contributions</title><path fill="#292929" d="M806.4 324.8L833.2 322.9L833.2 324.5L806.4 326.4Z"/><path fill="#323232" d="M833.2 322.9L845 314L845 315.6L833.2 324.5Z"/><path fill="#414141" d="M818.3 315.9L845 314L833.2 322.9L806.4 324.8Z"/></g>
 <g><title>2026-11-29: 9 contributions</title><path fill="#254a44" d="M793.4 309.1L820.2 307.2L820.2 334.3L793.4 336.2Z"/><path fill="#325e53" d="M820.2 307.2L832 298.3L832 325.4L820.2 334.3Z"/><path fill="#437768" d="M805.3 300.2L832 298.3L820.2 307.2L793.4 309.1Z"/></g>
 <g><title>2026-11-30: 19 contributions</title><path fill="#306249" d="M900.8 241L927.5 239L927.5 273.4L900.8 275.3Z"/><path fill="#41815e" d="M927.5 239L939.4 230.1L939.4 264.5L927.5 273.4Z"/><path fill="#59a87c" d="M912.6 232L939.4 230.1L927.5 239L900.8 241Z"/></g>
-<g><title>2026-12-01: 10 contributions</title><path fill="#254a44" d="M887.8 257L914.5 255.1L914.5 283.2L887.8 285.1Z"/><path fill="#325e53" d="M914.5 255.1L926.4 246.2L926.4 274.3L914.5 283.2Z"/><path fill="#437768" d="M899.6 248.1L926.4 246.2L914.5 255.1L887.8 257Z"/></g>
+<g><title>2026-12-01: 21 contributions</title><path fill="#306249" d="M887.8 249.8L914.5 247.9L914.5 283.2L887.8 285.1Z"/><path fill="#41815e" d="M914.5 247.9L926.4 238.9L926.4 274.3L914.5 283.2Z"/><path fill="#59a87c" d="M899.6 240.8L926.4 238.9L914.5 247.9L887.8 249.8Z"/></g>
+<g><title>2026-12-02: 1 contribution</title><path fill="#254a44" d="M874.8 284.7L901.5 282.8L901.5 293L874.8 294.9Z"/><path fill="#325e53" d="M901.5 282.8L913.4 273.8L913.4 284.1L901.5 293Z"/><path fill="#437768" d="M886.6 275.7L913.4 273.8L901.5 282.8L874.8 284.7Z"/></g>
 <path d="M60 392.6L60 397.6" fill="none" stroke="#414141"/>
 <text class="mono" x="58" y="411.6" font-size="14" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Jun</text>
 <path d="M177.5 384.2L177.5 389.2" fill="none" stroke="#414141"/>
@@ -221,7 +221,7 @@
 <rect x="34" y="466" width="460" height="111" rx="12" fill="#202020" stroke="#414141"/>
 <text class="sans" x="55" y="494" font-size="20" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">Commit streaks</text>
 <text class="mono" x="473" y="492" font-size="11" font-weight="400" fill="#bdbdbd" text-anchor="end" letter-spacing="1.1">ALL TIME</text>
-<text class="sans" x="55" y="545" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">3</text>
+<text class="sans" x="55" y="545" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">4</text>
 <text class="sans" x="55" y="564" font-size="14" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Current streak (days)</text>
 <path d="M264 511L264 564" fill="none" stroke="#414141"/>
 <text class="sans" x="285" y="545" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">23</text>
@@ -232,12 +232,12 @@
 <text class="sans" x="527" y="545" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">79</text>
 <text class="sans" x="527" y="564" font-size="14" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Most in one day</text>
 <path d="M736 511L736 564" fill="none" stroke="#414141"/>
-<text class="sans" x="757" y="545" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">9.02</text>
+<text class="sans" x="757" y="545" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">8.84</text>
 <text class="sans" x="757" y="564" font-size="14" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Daily average</text>
 <text class="sans" x="34" y="623" font-size="26" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">Activity</text>
 <text class="mono" x="966" y="620" font-size="11" font-weight="400" fill="#bdbdbd" text-anchor="end" letter-spacing="1.1">ALL TIME / PUBLIC + PRIVATE</text>
 <rect x="34" y="637" width="932" height="79" rx="12" fill="#202020" stroke="#414141"/>
-<text class="sans" x="51" y="679" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">6,421</text>
+<text class="sans" x="51" y="679" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">6,433</text>
 <text class="sans" x="51" y="702" font-size="15" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Authored commits</text>
 <path d="M220.4 648L220.4 705" fill="none" stroke="#414141"/>
 <text class="sans" x="237.4" y="679" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">753</text>
@@ -249,7 +249,7 @@
 <text class="sans" x="610.2" y="679" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">16</text>
 <text class="sans" x="610.2" y="702" font-size="15" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Issues opened</text>
 <path d="M779.6 648L779.6 705" fill="none" stroke="#414141"/>
-<text class="sans" x="796.6" y="679" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">3</text>
+<text class="sans" x="796.6" y="679" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">4</text>
 <text class="sans" x="796.6" y="702" font-size="15" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Issue comments</text>
 <text class="sans" x="34" y="764" font-size="26" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">Repository footprint</text>
 <text class="mono" x="966" y="761" font-size="11" font-weight="400" fill="#bdbdbd" text-anchor="end" letter-spacing="1.1">OWNED REPOSITORIES</text>
@@ -260,13 +260,13 @@
 <text class="sans" x="206.3" y="820" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">90</text>
 <text class="sans" x="206.3" y="843" font-size="15" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Stargazers</text>
 <path d="M344.7 789L344.7 846" fill="none" stroke="#414141"/>
-<text class="sans" x="361.7" y="820" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">3</text>
+<text class="sans" x="361.7" y="820" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">4</text>
 <text class="sans" x="361.7" y="843" font-size="15" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Forks</text>
 <path d="M500 789L500 846" fill="none" stroke="#414141"/>
 <text class="sans" x="517" y="820" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">13</text>
 <text class="sans" x="517" y="843" font-size="15" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Watchers</text>
 <path d="M655.3 789L655.3 846" fill="none" stroke="#414141"/>
-<text class="sans" x="672.3" y="820" font-size="24" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">751.5 MiB</text>
+<text class="sans" x="672.3" y="820" font-size="24" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">752.8 MiB</text>
 <text class="sans" x="672.3" y="843" font-size="15" font-weight="400" fill="#bdbdbd" text-anchor="start" letter-spacing="0">Space used</text>
 <path d="M810.7 789L810.7 846" fill="none" stroke="#414141"/>
 <text class="sans" x="827.7" y="820" font-size="32" font-weight="600" fill="#f3f3f3" text-anchor="start" letter-spacing="0">10</text>
